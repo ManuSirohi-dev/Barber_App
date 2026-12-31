@@ -1,0 +1,21 @@
+{
+  "name": "barberconnect",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Barber booking prototype: barbers register, customers book time slots, barbers approve.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "firebase": "^10.14.1"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.9"
+  }
+}
